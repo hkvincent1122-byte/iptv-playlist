@@ -191,6 +191,26 @@ for e in kept:
     ext = re.sub(r'tvg-name="[^"]*"', f'tvg-name="{e["display"]}"', ext)
     lines.append(ext); lines += e["opts"]; lines.append(e["url"])
 OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+# Fast-zapping variant: only confirmed-alive lines, fastest per channel,
+# low network cache. Uncertain (geo-blocked from prober) lines excluded.
+fast_by = {}
+for e in kept:
+    if not e["ok"]:
+        continue
+    k = (e["out_group"], e["display"])
+    if k not in fast_by or e["dt"] < fast_by[k]["dt"]:
+        fast_by[k] = e
+fast_lines = ['#EXTM3U x-tvg-url="https://laobaiepg.laobaitv.net/guide.xml.gz"',
+              "# 快速换台版：只保留实测能播且响应最快的线路，每台1条，带低缓存设置", ""]
+for e in sorted(fast_by.values(),
+                key=lambda e: (group_key(e["out_group"]), chan_key(e))):
+    ext = re.sub(r'group-title="[^"]*"',
+                 f'group-title="{group_label(e["out_group"])}"', e["extinf"])
+    ext = ext.rsplit(",", 1)[0] + "," + e["display"]
+    fast_lines += [ext, "#EXTVLCOPT:network-caching=500", e["url"]]
+(BASE / "playlist_fast.m3u").write_text(
+    "\n".join(fast_lines) + "\n", encoding="utf-8")
+print("fast channels:", len(fast_by))
 report = {"time": now, "lines": len(kept),
           "channels": sum(chans.values()),
           "alive_lines": sum(e["ok"] for e in kept),
