@@ -9,9 +9,9 @@ http://r.jdshipin.com/ndGgS
 #EXTINF:-1 tvg-name="TVB Plus 82台（六合彩开奖直播）" tvg-logo="https://epg.112114.xyz/logo/TVB Plus.png" group-title="01·香港频道",TVB Plus 82台（六合彩开奖直播）
 http://r.jdshipin.com/Nr5jq
 #EXTINF:-1 tvg-name="HOY TV" tvg-logo="https://epg.112114.xyz/logo/HOY TV.png" group-title="01·香港频道",HOY TV
-http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
-#EXTINF:-1 tvg-name="HOY TV" tvg-logo="https://epg.112114.xyz/logo/HOY TV.png" group-title="01·香港频道",HOY TV
 http://r.jdshipin.com/sFw4S
+#EXTINF:-1 tvg-name="HOY TV" tvg-logo="https://epg.112114.xyz/logo/HOY TV.png" group-title="01·香港频道",HOY TV
+http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
 #EXTINF:-1 tvg-id="HongKongInternationalBusinessChannel.hk@SD" tvg-name="HOY国际财经台" tvg-logo="https://i.imgur.com/jaIdkbz.png" group-title="01·香港频道",HOY国际财经台
 https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
 #EXTINF:-1 tvg-id="HOYInfotainment.hk@HD" tvg-name="HOY资讯台" tvg-logo="https://i.imgur.com/LNokYLQ.png" group-title="01·香港频道",HOY资讯台
@@ -27,13 +27,13 @@ http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰中文.png" group-title="01·香港频道",凤凰中文
 http://r.jdshipin.com/cCCzW
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="01·香港频道",凤凰资讯
-http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="01·香港频道",凤凰资讯
 http://r.jdshipin.com/0Rp07
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="01·香港频道",凤凰香港
-http://r.jdshipin.com/yDoTN
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰资讯.png" group-title="01·香港频道",凤凰资讯
+http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="01·香港频道",凤凰香港
 http://r.jdshipin.com/NfC0f
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰香港.png" group-title="01·香港频道",凤凰香港
+http://r.jdshipin.com/yDoTN
 #EXTINF:-1 tvg-name="无线新闻台" tvg-logo="https://epg.112114.xyz/logo/無綫新聞台.png" group-title="01·香港频道",无线新闻台
 https://cdn.haititivi.com/website/haitinews/index.m3u8
 #EXTINF:-1 tvg-name="无线新闻台" tvg-logo="https://epg.112114.xyz/logo/無綫新聞台.png" group-title="01·香港频道",无线新闻台
@@ -43,17 +43,17 @@ https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
 #EXTINF:-1 tvg-name="明珠台" tvg-logo="https://epg.112114.xyz/logo/明珠台.png" group-title="01·香港频道",明珠台
 http://r.jdshipin.com/ZQ4kN
 #EXTINF:-1 tvg-name="有线新闻台" tvg-logo="https://epg.112114.xyz/logo/有線新聞台.png" group-title="01·香港频道",有线新闻台
-http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
-#EXTINF:-1 tvg-name="有线新闻台" tvg-logo="https://epg.112114.xyz/logo/有線新聞台.png" group-title="01·香港频道",有线新闻台
 http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 tvg-name="有线新闻台" tvg-logo="https://epg.112114.xyz/logo/有線新聞台.png" group-title="01·香港频道",有线新闻台
+http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
 #EXTINF:-1 tvg-id="港台電視 31" tvg-name="港台电视31" tvg-logo="https://www.xn--rgv465a.top/tvlogo/港台电视31.png" group-title="01·香港频道",港台电视31
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 #EXTINF:-1 tvg-name="港台电视31" tvg-logo="https://epg.112114.xyz/logo/港台電視31.png" group-title="01·香港频道",港台电视31
 http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
 #EXTINF:-1 tvg-name="港台电视32" tvg-logo="https://epg.112114.xyz/logo/港台電視32.png" group-title="01·香港频道",港台电视32
-http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32
-#EXTINF:-1 tvg-name="港台电视32" tvg-logo="https://epg.112114.xyz/logo/港台電視32.png" group-title="01·香港频道",港台电视32
 http://45.192.97.170:8880/play/1203.m3u8
+#EXTINF:-1 tvg-name="港台电视32" tvg-logo="https://epg.112114.xyz/logo/港台電視32.png" group-title="01·香港频道",港台电视32
+http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32
 #EXTINF:-1 tvg-id="RTHKTV33.hk@SD" tvg-name="港台电视33" tvg-logo="https://i.imgur.com/2MProun.png" group-title="01·香港频道",港台电视33
 https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
 #EXTINF:-1 tvg-id="RTHKTV34.hk@SD" tvg-name="港台电视34" tvg-logo="https://i.imgur.com/Kq5A6Qn.png" group-title="01·香港频道",港台电视34
