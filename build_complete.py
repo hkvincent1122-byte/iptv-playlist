@@ -103,32 +103,44 @@ print("candidate lines:", len(pool),
       "channels:", len({(e['out_group'], e['display']) for e in pool}))
 
 def probe(e, retry=True):
+    """Return (alive, seconds, hard_dead). Hard-dead = 404/410, DNS failure,
+    connection refused, or 200 but not a stream playlist. Timeouts and
+    403-style blocks are uncertain (often geo-restriction), kept as fallback."""
+    import socket, urllib.error
     t0 = time.time()
     try:
         req = urllib.request.Request(e["url"], headers=UA)
         with urllib.request.urlopen(req, timeout=8) as r:
             head = r.read(1024)
-            ok = r.status == 200 and bool(head) and (
-                b"#EXTM3U" in head or head[:1] == b"\x47" or head[:3] == b"FLV"
-                or (r.headers.get_content_type() or "").startswith(("video/", "application/octet-stream")))
-            return ok, round(time.time() - t0, 2)
+            if b"#EXTM3U" in head or head[:1] == b"\x47" or head[:3] == b"FLV":
+                return True, round(time.time() - t0, 2), False
+            return False, round(time.time() - t0, 2), True
+    except urllib.error.HTTPError as ex:
+        if ex.code in (404, 410):
+            return False, round(time.time() - t0, 2), True
+        if retry and not e["out_group"].startswith("地方"):
+            return probe(e, retry=False)
+        return False, round(time.time() - t0, 2), False
+    except (socket.gaierror, ConnectionRefusedError):
+        return False, round(time.time() - t0, 2), True
     except Exception:
         if retry and not e["out_group"].startswith("地方"):
             return probe(e, retry=False)
-        return False, round(time.time() - t0, 2)
+        return False, round(time.time() - t0, 2), False
 
 if os.environ.get("SKIP_PROBE"):
-    for e in pool: e["ok"], e["dt"] = False, 9.99
+    for e in pool: e["ok"], e["dt"], e["dead"] = False, 9.99, False
 else:
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
-        for e, (ok, dt) in zip(pool, ex.map(probe, pool)):
-            e["ok"], e["dt"] = ok, dt
+        for e, (ok, dt, dead) in zip(pool, ex.map(probe, pool)):
+            e["ok"], e["dt"], e["dead"] = ok, dt, dead
 
 by_chan = collections.defaultdict(list)
 for e in pool:
     by_chan[(e["out_group"], e["display"])].append(e)
 kept = []
 for (group, name), cands in by_chan.items():
+    cands = [e for e in cands if not e.get("dead")]
     cands.sort(key=lambda e: (not e["ok"], e["dt"]))
     cap = 3 if name.startswith("TVB Plus") else 2
     kept += cands[:cap]
