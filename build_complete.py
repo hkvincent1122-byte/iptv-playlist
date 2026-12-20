@@ -88,7 +88,7 @@ for path, source in [("candidates.m3u8", "curated"),
         url = e["url"]
         if not url.startswith(("http://", "https://")) or "[" in url.split("/")[2]:
             continue
-        if "youtube.com" in url or "127.0.0.1" in url or url in seen:
+        if "youtube.com" in url or "127.0.0.1" in url or "seb.sason.top" in url or "wanfudaluye" in url or url in seen:
             continue
         c = classify(e, source)
         if not c:

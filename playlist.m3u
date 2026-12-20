@@ -97,16 +97,8 @@ https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBS新闻" tvg-name="TVBS新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/TVBS新闻台.png" group-title="03·台湾频道",TVBS新闻台
 http://61.221.215.25:8800/hls/9/index.m3u8
-#EXTINF:-1 tvg-id="TVBSNews.tw@SD" tvg-name="TVBS新闻台" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="03·台湾频道",TVBS新闻台
-http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="三立戏剧台" tvg-name="三立戏剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三立戏剧.png" group-title="03·台湾频道",三立戏剧
 http://61.221.215.25:8800/hls/41/index.m3u8
-#EXTINF:-1 tvg-id="SETNews.tw@SD" tvg-name="三立新闻台" tvg-logo="https://i.imgur.com/EGVbAvJ.png" group-title="03·台湾频道",三立新闻台
-http://seb.sason.top/sc/sllive_fhd.m3u8
-#EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-name="东森新闻台" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="03·台湾频道",东森新闻台
-http://seb.sason.top/sc/dsxw_fhd.m3u8
-#EXTINF:-1 tvg-id="EBCFinancialNews.tw@SD" tvg-name="东森财经新闻台" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="03·台湾频道",东森财经新闻台
-http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-id="CTiVariety.tw@SD" tvg-name="中天综合台" tvg-logo="https://i.imgur.com/tqsKObw.png" group-title="03·台湾频道",中天综合台
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-id="人间卫视" tvg-name="人间卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/人间卫视.png" group-title="03·台湾频道",人间卫视
@@ -115,8 +107,6 @@ http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
 http://61.221.215.25:8800/hls/39/index.m3u8
 #EXTINF:-1 tvg-id="PTS3.tw@SD" tvg-name="公视3台" tvg-logo="https://i.imgur.com/I6sVDDt.png" group-title="03·台湾频道",公视3台
 http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-id="CTSNews.tw@SD" tvg-name="华视新闻" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="03·台湾频道",华视新闻
-http://seb.sason.top/sc/hsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw@SD" tvg-name="原住民族电视台" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="03·台湾频道",原住民族电视台
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 tvg-id="IndigenousTV.tw@SD" tvg-name="原住民族电视台" tvg-logo="https://i.imgur.com/vmk4F9u.png" group-title="03·台湾频道",原住民族电视台
@@ -127,10 +117,6 @@ http://162.19.247.76:22222/live/taishi/index.m3u8
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-id="TTVNews.tw@SD" tvg-name="台视新闻台" tvg-logo="https://i.imgur.com/AfkK0gv.png" group-title="03·台湾频道",台视新闻台
 https://live.wcetv.com/hls/master-ttvnews.m3u8
-#EXTINF:-1 tvg-id="DaAi1.tw@SD" tvg-name="大爱一台" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="03·台湾频道",大爱一台
-https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 tvg-id="DaAi2.tw@SD" tvg-name="大爱二台" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="03·台湾频道",大爱二台
-https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 tvg-id="大立电视台" tvg-name="大立电视台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/大立电视台.png" group-title="03·台湾频道",大立电视台
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-id="Good2.tw@SD" tvg-name="好消息2台" tvg-logo="https://i.imgur.com/YxFRoft.png" group-title="03·台湾频道",好消息2台
@@ -139,12 +125,6 @@ https://live.streamingfast.net/osmflivech2.m3u8
 https://live.streamingfast.net/osmflivech1.m3u8
 #EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-name="客家电视台" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="03·台湾频道",客家电视台
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="FTV.tw@SD" tvg-name="民视" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="03·台湾频道",民视
-http://seb.sason.top/ptv/ftv.php?id=ms
-#EXTINF:-1 tvg-id="FTVTaiwan.tw" tvg-name="民视台湾台" tvg-logo="https://i.imgur.com/p108I5g.png" group-title="03·台湾频道",民视台湾台
-http://seb.sason.top/ptv/ftv.php?id=tw
-#EXTINF:-1 tvg-id="FTVOne.tw@SD" tvg-name="民视第一台" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="03·台湾频道",民视第一台
-http://seb.sason.top/ptv/ftv.php?id=dy
 #EXTINF:-1 tvg-id="纬来精采" tvg-name="纬来精采" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来精采.png" group-title="03·台湾频道",纬来精采
 http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1 tvg-id="BeautifulLifeTV.tw@SD" tvg-name="美丽人生电视台" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="03·台湾频道",美丽人生电视台
