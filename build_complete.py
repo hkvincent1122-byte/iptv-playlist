@@ -133,6 +133,14 @@ for (group, name), cands in by_chan.items():
     cap = 3 if name.startswith("TVB Plus") else 2
     kept += cands[:cap]
 
+def group_label(g):
+    head={"香港频道":"01·香港频道","澳门频道":"02·澳门频道","台湾频道":"03·台湾频道",
+          "中国大陆·央视":"04·央视","中国大陆·卫视":"05·各省卫视"}
+    if g in head: return head[g]
+    if g.startswith("地方·"):
+        prov=g[3:]; idx=PROV_ORDER.index(prov) if prov in PROV_ORDER else 99
+        return f"{6+idx:02d}·地方·{prov}"
+    return g
 def group_key(g):
     head = ["香港频道", "澳门频道", "台湾频道", "中国大陆·央视", "中国大陆·卫视"]
     if g in head:
@@ -163,7 +171,7 @@ lines = ['#EXTM3U x-tvg-url="https://laobaiepg.laobaitv.net/guide.xml.gz"',
          "# 同一频道多条为备用线路（能连通的排前面）；静态文件会随源站变化失效，长期请用订阅链接自动更新",
          ""]
 for e in kept:
-    ext = re.sub(r'group-title="[^"]*"', f'group-title="{e["out_group"]}"', e["extinf"])
+    ext = re.sub(r'group-title="[^"]*"', f'group-title="{group_label(e["out_group"])}"', e["extinf"])
     if "group-title=" not in ext:
         ext = ext.rsplit(",", 1)[0] + f' group-title="{e["out_group"]}",' + e["display"]
     else:
